@@ -1,0 +1,109 @@
+# 🎓 Proactive Dropout Mitigation for School Student Success
+
+<p>
+  <b>An ML-powered Student Management System for proactive dropout identification and student success.</b>
+</p>
+
+---
+
+## 🌟 About the Project
+
+A full-stack **Student Management System** designed to streamline school administration and identify students at risk of dropping out using Machine Learning.
+
+The platform centralizes student records, attendance tracking, and predictive analytics, helping educational institutions take timely action to improve student outcomes.
+
+## ✨ Key Highlights
+
+- 🏫 Supports structured management of **100+ student records**.
+- 🤖 Achieved **94% accuracy** in dropout risk prediction.
+- 📊 Provides dashboards for monitoring student information and dropout risks.
+- 🔐 Implements role-based authentication and access control.
+- ⚡ Enables proactive identification of at-risk students.
+
+## 🚀 Features
+
+### 👨‍🎓 Student Management
+- Add, update, and delete student records.
+- Manage student profiles and profile photos.
+- Track and maintain attendance records.
+- Centralized student information management.
+
+### 🧠 Dropout Risk Prediction
+- ML-based dropout risk assessment.
+- Analyzes attendance and academic performance data.
+- Identifies students who may be at risk.
+- Supports early intervention through predictive insights.
+
+### 🔒 Role-Based Access
+- **Admin:** Complete system management.
+- **Principal:** Student records and performance monitoring.
+- **Teachers:** Student information and reports, attendance and record management.
+- **Policy Makers:** Analyse dropout stats of schools based on different categories(Type of school/caste/gender/region etc.,) and regulate policies accordingly .
+
+## 🛠️ Tech Stack
+
+| Category | Technologies |
+|---|---|
+| 🎨 Frontend | HTML, CSS, JavaScript |
+| ⚙️ Backend | PHP |
+| 🗄️ Database | MySQL |
+| 🔐 Authentication | Role-Based Access Control |
+| 🤖 Machine Learning | Predictive Dropout Detection |
+
+## 📈 Model Performance
+
+The integrated Machine Learning model evaluates student-related data to identify potential dropout risks.
+
+| Metric | Result |
+|---|---|
+| Prediction Accuracy | **94%** |
+| Student Records | **100+** |
+| Application Type | Full-Stack Web Application |
+
+## 📚 Research Publication
+
+This project is supported by published research:
+
+**Full-Stack based Student Management System & Proactive Dropout Mitigation of School Students using Machine Learning Algorithms**
+
+- **Authors:** S. Geetha, G Smaran Nanjundiah, Shreyas S Tikotikar, P Shravya.
+- **Conference:** 2025 Annual International Conference on Data Science, Machine Learning and Blockchain Technology (AICDMB).
+- 📄 **Publication:** [Read on IEEE Xplore](https://ieeexplore.ieee.org/document/11277582)
+
+## ⚙️ Installation & Setup
+
+### Prerequisites
+- PHP
+- MySQL
+- XAMPP / WAMP
+- Web Browser
+
+### Steps
+
+**1. Clone the repository**
+```bash
+git clone https://github.com/ShreyasST/Proactive-Dropout-Mitigation-System-for-School-Students.git
+```
+
+**2. Configure the database**
+- Create a MySQL database named `school_db`.
+- Import the provided SQL dump.
+
+**3. Update database credentials**
+
+Configure the database connection in `connection.php`.
+
+**4. Run the application**
+- Place the project folder inside the XAMPP/WAMP web directory.
+- Start Apache and MySQL.
+- Open `http://localhost/<repo>` in your browser.
+
+## 🔗 Repository
+
+[View Source Code on GitHub](https://github.com/ShreyasST/Proactive-Student-Dropout-Mitigation-System-for-School-Students)
+
+---
+
+<p align="center">
+  ⭐ If you find this project interesting, consider giving it a star!
+</p>
