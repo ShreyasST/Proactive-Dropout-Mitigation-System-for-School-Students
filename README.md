@@ -79,10 +79,10 @@ This project is supported by published research:
 ## ⚙️ Installation & Setup
 
 ### Prerequisites
-- PHP
-- MySQL
-- XAMPP / WAMP
-- Web Browser
+
+- **PHPMailer** (included in the codebase)
+- **XAMPP** or **WAMP** (for local server testing)
+- **phpMyAdmin** (included with XAMPP/WAMP for managing the MySQL database)
 
 ### Steps
 
