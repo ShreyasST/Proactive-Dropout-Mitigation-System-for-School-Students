@@ -38,7 +38,7 @@ The platform centralizes student records, attendance tracking, and predictive an
 - **Admin:** Complete system management.
 - **Principal:** Student records and performance monitoring.
 - **Teachers:** Student information and reports, attendance and record management.
-- **Policy Makers:** Analyse dropout stats of schools based on different categories(Type of school/caste/gender/region etc.,) and regulate policies accordingly .
+- **Policy Makers(BEO's, Government Officials):** Analyse dropout stats of schools based on different categories(Type of school/caste/gender/region etc.,) and regulate policies accordingly .
 
 ## 🛠️ Tech Stack
 
@@ -100,7 +100,7 @@ Configure the database connection in `connection.php`.
 
 ## 🔗 Repository
 
-[View Source Code on GitHub](https://github.com/ShreyasST/Proactive-Student-Dropout-Mitigation-System-for-School-Students)
+[View Source Code on GitHub](https://github.com/ShreyasST/Proactive-Dropout-Mitigation-System-for-School-Students/tree/main/Student-Dropout-Project)
 
 ---
 
