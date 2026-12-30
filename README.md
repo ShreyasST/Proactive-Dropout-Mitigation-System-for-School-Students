@@ -50,9 +50,11 @@ The platform centralizes student records, attendance tracking, and predictive an
 |---|---|
 | 🎨 Frontend | HTML, CSS, JavaScript |
 | ⚙️ Backend | PHP |
-| 🗄️ Database | MySQL |
-| 🔐 Authentication | Role-Based Access Control |
+| 🗄️ Database | MySQL (managed via phpMyAdmin) |
+| 🖥️ Server | XAMPP (Local Server Testing) |
+| 🔐 Authentication | Role-Based Access Control (RBAC) |
 | 🤖 Machine Learning | Predictive Dropout Detection |
+
 
 ## 📈 Model Performance
 
