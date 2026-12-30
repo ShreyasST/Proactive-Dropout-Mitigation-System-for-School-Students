@@ -1,7 +1,11 @@
-# 🎓 Proactive Dropout Mitigation for School Student Success
+# 🎓 AI-Powered Student Attendance Tracking, Proactive Dropout Identification and Reporting System
 
 <p>
-  <b>An ML-powered Student Management System for proactive dropout identification and student success.</b>
+  <b>An ML-powered Student Management System designed to monitor student attendance and proactively identify students at risk of dropping out.
+The system analyzes attendance patterns and classifies students into different dropout-risk categories using machine learning algorithms.
+It enables early identification and proactive intervention to address irregular attendance and prevent potential student dropouts.
+Automated reports and analytical dashboards provide actionable insights to higher authorities, education officials, and policymakers.
+The projectaims to improve student attendance, reduce dropout rates, strengthen institutional monitoring, and support data-driven educational policymaking. .</b>
 </p>
 
 ---
