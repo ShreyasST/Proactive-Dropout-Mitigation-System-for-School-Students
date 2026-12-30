@@ -5,7 +5,7 @@
 The system analyzes attendance patterns and classifies students into different dropout-risk categories using machine learning algorithms.
 It enables early identification and proactive intervention to address irregular attendance and prevent potential student dropouts.
 Automated reports and analytical dashboards provide actionable insights to higher authorities, education officials, and policymakers.
-The projectaims to improve student attendance, reduce dropout rates, strengthen institutional monitoring, and support data-driven educational policymaking.</b>
+The project aims to improve student attendance, reduce dropout rates, strengthen institutional monitoring, and support data-driven educational policymaking.</b>
 </p>
 
 ---
